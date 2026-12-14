@@ -1,0 +1,10 @@
+MEUFINANCEIRO — instalação pelo GitHub
+1. Extraia o ZIP. Crie um repositório público chamado meufinanceiro no GitHub, com branch main.
+2. No navegador do celular (modo computador se necessário), abra o repositório, Add file > Upload files. Envie os arquivos da raiz, sem a pasta externa. Commit changes.
+3. Crie o workflow separadamente se o upload não aceitar a pasta oculta: Add file > Create new file; nome .github/workflows/build.yml; cole todo o conteúdo do build.yml fornecido. Commit changes.
+4. Settings > Pages > Build and deployment > Source > GitHub Actions.
+5. Actions > Publicar PWA e gerar APK > Run workflow > main > Run workflow. Aguarde os dois jobs.
+6. Abra https://SEU-USUARIO.github.io/meufinanceiro/ no Chrome. Menu > Adicionar à tela inicial / Instalar aplicativo.
+7. APK: Actions > execução concluída > Artifacts > MeuFinanceiro-APK. Extraia o ZIP baixado e abra app-debug.apk. Autorize instalação de fonte desconhecida se necessário.
+8. Antes de trocar de versão, Ajustes > Exportar backup; na outra versão, Restaurar backup. Não publique backups no GitHub.
+Limitações: alertas dentro do app, sem notificações em segundo plano; dados locais sem PIN/biometria; CSV abre no Excel, PDF via impressão quando suportada pelo dispositivo; APK debug, sem chave permanente (atualizações podem exigir reinstalação). Não há sincronização, anexos, importação Excel, cartões ou parcelamento automático nesta versão. Teste de sintaxe JS realizado; build Android e instalação dependem de execução no GitHub. Não há dados reais cadastrados.
